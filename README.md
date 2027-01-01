@@ -6,13 +6,13 @@ Windows + Android 双端第三方短剧 / 短视频客户端「浮光」的公�
 
 | 平台 | 版本 | 下载 | 说明 |
 | --- | --- | --- | --- |
-| Windows x64 安装版 | 0.0.1 | [浮光-v0.0.1-win-x64-setup.exe](https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-win-x64/浮光-v0.0.1-win-x64-setup.exe) | 用户级安装到 `%LOCALAPPDATA%\Programs\浮光`，无需管理员权限；随包附带 ffmpeg.exe |
-| Android arm64 | 0.0.1 | [浮光-v0.0.1-android-arm64.apk](https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-android-arm64/浮光-v0.0.1-android-arm64.apk) | 包名 `dev.zqan.fuguang`，Android 7.0+（minSdk 24），arm64-v8a |
+| Windows x64 安装版 | 0.0.1 | [fuguang-v0.0.1-win-x64-setup.exe](https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-win-x64/fuguang-v0.0.1-win-x64-setup.exe) | 用户级安装到 `%LOCALAPPDATA%\Programs\浮光`，无需管理员权限；随包附带 ffmpeg.exe |
+| Android arm64 | 0.0.1 | [fuguang-v0.0.1-android-arm64.apk](https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-android-arm64/fuguang-v0.0.1-android-arm64.apk) | 包名 `dev.zqan.fuguang`，Android 7.0+（minSdk 24），arm64-v8a |
 
 GitHub 原始直链（明文）：
 
-- Windows：<https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-win-x64/浮光-v0.0.1-win-x64-setup.exe>
-- Android：<https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-android-arm64/浮光-v0.0.1-android-arm64.apk>
+- Windows：<https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-win-x64/fuguang-v0.0.1-win-x64-setup.exe>
+- Android：<https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-android-arm64/fuguang-v0.0.1-android-arm64.apk>
 
 校验值见对应 Release 的 `.sha256` 附件。
 
